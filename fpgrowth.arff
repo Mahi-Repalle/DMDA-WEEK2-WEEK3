@@ -1,0 +1,14 @@
+@relation fpgrowth
+
+@attribute Milk {T}
+@attribute Bread {T}
+@attribute Butter {T}
+@attribute Eggs {T}
+
+@data
+
+T,T,T,?
+T,T,?,?
+T,T,T,T
+?,T,T,?
+T,?,T,T

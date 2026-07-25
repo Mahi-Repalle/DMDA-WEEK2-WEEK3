@@ -1,0 +1,13 @@
+@relation marketbasket
+@attribute bread{t}
+@attribute butter{t}
+@attribute milk{t}
+@attribute beer{t}
+@attribute cookies{t}
+@attribute diapers{t}
+@data
+t,t,t,?,?,?
+t,t,?,?,?,?
+?,?,?,t,t,t
+t,t,t,?,?,t
+?,?,?,t,?,t

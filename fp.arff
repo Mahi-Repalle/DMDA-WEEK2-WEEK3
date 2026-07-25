@@ -1,0 +1,21 @@
+@relation fp
+
+@attribute A{T}
+@attribute C{T}
+@attribute D{T}
+@attribute E{T}
+@attribute I{T}
+@attribute K{T}
+@attribute M{T}
+@attribute N{T}
+@attribute O{T}
+@attribute U{T}
+@attribute Y{T}
+
+@data
+
+?,?,?,T,?,T,T,T,T,?,T
+?,?,T,T,?,T,?,T,T,?,T
+T,?,?,T,?,T,T,?,?,?,?
+?,T,?,?,?,T,T,?,?,T,T
+?,T,?,T,T,T,?,?,T,?,?

@@ -1,0 +1,19 @@
+@relation associapriori
+
+@attribute A{T}
+@attribute B{T}
+@attribute C{T}
+@attribute D{T}
+@attribute E{T}
+
+@data
+
+T,T,?,?,?
+?,T,?,T,?
+?,T,T,?,?
+T,T,?,T,?
+T,?,T,?,?
+?,T,T,?,?
+T,?,T,?,?
+T,T,T,?,T
+T,T,T,?,?
